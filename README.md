@@ -199,4 +199,6 @@ Aggregates only (no business names), by Spanish city, province and sector. CC BY
 ## DOI
 Archivado en Zenodo (CERN): **https://doi.org/10.5281/zenodo.24424244** (apunta siempre a la última versión; noviembre de 2026: 10.5281/zenodo.24424245).
 
+También en Kaggle, con los mismos ficheros y la descripción en inglés: **https://www.kaggle.com/datasets/onubia/spain-business-websites-377113-measured-2026**.
+
 Rodríguez, J. (2026). *Observatorio de las webs de los negocios de España: 377.113 webs medidas una a una (noviembre de 2026)* [Conjunto de datos]. Onubia. Zenodo. https://doi.org/10.5281/zenodo.24424244
